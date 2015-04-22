@@ -1,1 +1,1 @@
-put helpful links here
+[VirtualBox Programming Guide and Reference](http://download.virtualbox.org/virtualbox/SDKRef.pdf)
