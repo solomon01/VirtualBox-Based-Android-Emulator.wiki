@@ -1,1 +1,4 @@
-team member GitHub links
+The team members are
+* Jeremiah Frabke
+* Solomon Habtemariam
+* Omar Saadoun
