@@ -1,1 +1,1 @@
-* [Project Proposal](file:///home/solomon/Desktop/ece412-413/project%20documents/PSU%20CapStone%20Project%20Proposal.pdf)
+![project proposal](https://cloud.githubusercontent.com/assets/9142809/8142243/92b101ba-112b-11e5-86fa-424999dbf4ca.PNG)
