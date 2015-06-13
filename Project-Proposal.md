@@ -29,9 +29,10 @@ the data that they return (at least GPA and accelerometer). In this case, emulat
 insert SW between the HW sensor and the OS. This SW should intercept the HW data from
 the sensor and replace it with data from another source (e.g. SD card).
 * Add SW to the system to allow programmatic control of the fake sensor data (e.g. on/off)
+
 The successful prototype would be able to fool an app that uses GPS data into thinking it’s in
 Cairo, then Tokyo, then Paris without leaving town. With programmatic controls, a test developer
 could create an automated test that uses SD data to test how an app responds to sensor data.
+
 Other sensors can be prototyped as well. This includes Hall, accelerometers, heat, fingerprint,
 camera, etc. The ability to fool multiple sensors at one time is highly desired but not required.
-TAI Page 1
