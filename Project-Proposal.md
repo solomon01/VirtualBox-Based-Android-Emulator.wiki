@@ -1,1 +1,1 @@
-* project proposal goes here
+![](file:///home/solomon/Desktop/ece412-413/project%20documents/PSU%20CapStone%20Project%20Proposal.pdf)
