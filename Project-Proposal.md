@@ -1,11 +1,13 @@
 PSU CapStone Project Proposal
 Tuesday, October 7, 2014 8:23 AM
 Status
-* CapStone Project entered into PSU system 
-                                                                                                                                                                                            
+* CapStone Project entered into PSU system                                                                                                                                                                                        
     ○ Prototype Genymotion style emulator with sensor faking extensions to the HAL
+
     ○ Students get to choose, so we'll find out if we are chosen
+
     ○ A few meetings, some minor equipment (less than $500) and we have it all on hand now
+
 Android Emulator Extension Project
 Problem Statement:
 In today's Android App development community, the typical app developer must choose between:
