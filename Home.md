@@ -1,1 +1,3 @@
-this page will contain description about the project
+Welcome to group 32 project Wiki.
+
+This project is concerned with the Android cross platform emulator that integrates a test bench for sensor simulation.  This is the Portland State Senior Capstone project sponsored by Intel.  The wiki pages that come after this one will describe in greater detail the project requirements, description, and evaluation for our project as our team creates this project.  This will be a living document, and each of the subsequent pages are subject to much change, and we hope complete this endeavor by Spring 2015.  
