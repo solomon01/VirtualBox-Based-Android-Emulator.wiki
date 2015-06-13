@@ -1,4 +1,4 @@
-The group members are
+The team members are
 * Jeremiah Frabke
 * Solomon Habtemariam
 * Omar Saadoun
