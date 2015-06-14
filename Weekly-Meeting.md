@@ -11,20 +11,35 @@ This the communications in this project were mainly done by email, Google hangou
 **Third Meeting**
 * Every group member was successful installing VirtualBox in the host machine assigned to the member
 * Members agreed to install download at Android ISO for Android 5.0, install it in the VirtualBox and take the at-least one snapshot for the virtual machine, test every thing works fine.
-* Members agreed on to make sure that After installing the second Android ISO the emulation environemtn is going to perform the emulation task properly.
+* Members agreed on to make sure that After installing the second Android ISO the emulation environment is going to perform the emulation task properly.
 
 **Fourth Meeting**
-* Write about initial python code
+* Python code was decided to be the scripting language for automation.
+* Initial automation of VirtualBox startup was shown to be possible using python.  Members all installed python 2.7.5 as an initial test.
+* VirtualBox has both a CLI and API for the python language.  Additional tests will be done to determine which is better to hook into for this project.
 
 **Fifth Meeting**
-* Write about ADB instalation and apk,,, fake gps app through apk and play
+* Python automation is done, and python scripting for automated installation is in progress.  
+* The VirtualBox CLI was determined to be the easiest fit for the project at this time.  
+* ADB installation was now progressing after figuring out the issue with the network bridge and port forwarding.  * The team was able to successfully interface with the emulator over ADB and install packages.
+* Testing of the fakeGPS app is now underway, initial test on team machines look positive.
 
 **Sixth Meeting**
-* OpenIntents software
+* Testing of the fakeGPS app was successful on all versions of android except for 4.4, it would not display the map.
+* Sensor simulator software was found by Omar that would automate sensor data to the emulator over ADB.  It is called OpenIntent.
+* Added OpenIntent to the software stack that had to be deployed with the python files.  Installation wrapper is nearing completion and has been successfully tested on Windows and Linux.
+* OpenIntent software allows for our project to simulate all similar sensors across platforms, this is a big win for us.
 
 **Seventh meeting**
-* Instalation package and finalized python codes
+* The installation package is now done.
+* Windows and Mac OS can now be installed from the software stack without any internet connection, but Linux still requires an internet connection.
+* Python startup code is now has parameters so that it can be automated via wrapper scripts for extensibility.
+* Golden production of code is now on google drive.
+* Started working on documentation and poster.
 
 **Eighth Meeting**
-* Poster and Presentation 
+* Poster work continues.
+* Presentation discussion underway.
+* Team decides to have two demo machines on the Mac minis to show equal hardware running the different software.
+* Test bench of the OpenIntent software and startup speed between the VirtualBox emulation and the Android SDK chosen as the drivers of the presentation. 
 
