@@ -6,10 +6,10 @@
     * ADB-Uninstall.sh
   * Windows
    * adb
-    * adb.exe
-    * AdbWinApi.dll
-    * fastboot.exe
-    * AdbWinUsbApi.dll
+     * adb.exe
+     * AdbWinApi.dll
+     * fastboot.exe
+     * AdbWinUsbApi.dll
    * driver
    * xp
    * install.bat
