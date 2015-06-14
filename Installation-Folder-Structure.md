@@ -5,7 +5,7 @@
     * ADB-Install-Mac.sh
     * ADB-Uninstall.sh
   * Windows
-   * adb
+    * adb
      * adb.exe
      * AdbWinApi.dll
      * fastboot.exe
