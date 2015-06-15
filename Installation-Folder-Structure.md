@@ -1,10 +1,10 @@
 * Vbox
  * ADB
-  * OSX
+   * OSX
     * Mac
     * ADB-Install-Mac.sh
     * ADB-Uninstall.sh
-  * Windows
+   * Windows
     * adb
       * adb.exe
       * AdbWinApi.dll
