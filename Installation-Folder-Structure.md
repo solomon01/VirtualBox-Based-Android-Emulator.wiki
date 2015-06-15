@@ -1,21 +1,47 @@
 * Vbox
  * ADB
    * OSX
-    * Mac
-    * ADB-Install-Mac.sh
-    * ADB-Uninstall.sh
-   * Windows
-    * adb
-      * adb.exe
-      * AdbWinApi.dll
-      * fastboot.exe
-      * AdbWinUsbApi.dll
-    * driver
-    * xp
-    * install.bat
+     * Mac
+       * ADB-Install-Mac.sh
+       * ADB-Uninstall.sh
+    * Windows
+      * adb
+        * adb.exe
+        * AdbWinApi.dll
+        * fastboot.exe
+        * AdbWinUsbApi.dll
+      * driver
+        * amd64
+        * i386
+        * android_winusb.inf
+        * androidwinusb86.cat
+        * androidwinusba64.cat
+        * DPInst_x64.exe
+        * DPInst_x86.exe
+      * xp
+        * SETX.exe
+      * install.bat
  * CommandFiles
+   * VM_GUI.py
+   * sensorsimulator
  * Linux
+   * 32
+     * virtualbox-4.3_4.3.28-100309-Ubuntu-raring_i386.deb
+   * 64
+     * virtualbox-4.3_4.3.28-100309-Ubuntu-raring_amd64.deb
  * OSX
+   * VirtualBox-4.3.28-100309-OSX.dmg
  * VirtualBox VMs
+   * PJVM
+   * TestVM
  * Windows
+   * DriverInstaller.py
+   * Installers
+     * VirtualBox-4.3.24-r98716-MultiArch_amd64.msi
+     * VirtualBox-4.3.24-r98716-MultiArch_x86.msi
+     * common.cab
+   * x32
+     * Drivers
+   * x64
+     * Drivers
  * EmulatorInstaller.py
